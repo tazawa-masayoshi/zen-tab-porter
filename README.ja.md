@@ -16,42 +16,28 @@ PC を移行するとき、これらをすべて手動で再設定する必要�
 
 ## 使い方
 
+### 事前準備
+
+コンソールのコマンド入力を有効にします（初回のみ）：
+
+1. Zen Browser のアドレスバーに `about:config` と入力
+2. `devtools.chrome.enabled` を検索
+3. `true` に変更
+
 ### エクスポート（旧 PC）
 
 1. **ブラウザコンソール**を開く：`Cmd+Shift+J`（macOS）/ `Ctrl+Shift+J`（Windows/Linux）
-2. 以下のワンライナーを貼り付けて **Enter**：
-
-```js
-fetch("https://raw.githubusercontent.com/tazawa-masayoshi/zen-tab-porter/main/export.js").then(r=>r.text()).then(eval)
-```
-
-3. JSON ファイルが自動的にダウンロードされます
-
-<details>
-<summary>別の方法：手動コピペ</summary>
-
-[`export.js`](export.js) の中身をすべてコピーし、コンソールに貼り付けて Enter。
-
-</details>
+2. [`export.js`](export.js) の中身をすべてコピー
+3. コンソール下部の入力欄に貼り付けて **Enter**
+4. JSON ファイルが自動的にダウンロードされます
 
 ### インポート（新 PC）
 
 1. **ブラウザコンソール**を開く：`Cmd+Shift+J`（macOS）/ `Ctrl+Shift+J`（Windows/Linux）
-2. 以下のワンライナーを貼り付けて **Enter**：
-
-```js
-fetch("https://raw.githubusercontent.com/tazawa-masayoshi/zen-tab-porter/main/import.js").then(r=>r.text()).then(eval)
-```
-
-3. ファイル選択ダイアログでエクスポートした JSON を選択
-4. インポート完了まで待機（進捗はコンソールにログ出力されます）
-
-<details>
-<summary>別の方法：手動コピペ</summary>
-
-[`import.js`](import.js) の中身をすべてコピーし、コンソールに貼り付けて Enter。
-
-</details>
+2. [`import.js`](import.js) の中身をすべてコピー
+3. コンソール下部の入力欄に貼り付けて **Enter**
+4. ファイル選択ダイアログでエクスポートした JSON を選択
+5. インポート完了まで待機（進捗はコンソールにログ出力されます）
 
 > **注意**: 貼り付け時に「Scam Warning!」と表示された場合は、先に `allow pasting` と入力して Enter を押してください。
 

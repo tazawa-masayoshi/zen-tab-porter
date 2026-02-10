@@ -16,42 +16,28 @@ When migrating to a new machine, you'd have to recreate everything manually. Zen
 
 ## Quick Start
 
+### Prerequisites
+
+Enable the console command input (one-time setup):
+
+1. Open `about:config` in Zen Browser
+2. Search for `devtools.chrome.enabled`
+3. Set it to `true`
+
 ### Export (on old machine)
 
 1. Open the **Browser Console**: `Cmd+Shift+J` (macOS) / `Ctrl+Shift+J` (Windows/Linux)
-2. Paste the following one-liner and press **Enter**:
-
-```js
-fetch("https://raw.githubusercontent.com/tazawa-masayoshi/zen-tab-porter/main/export.js").then(r=>r.text()).then(eval)
-```
-
-3. A JSON file will be downloaded automatically
-
-<details>
-<summary>Alternative: manual copy-paste</summary>
-
-Copy the entire contents of [`export.js`](export.js), paste into the console, and press Enter.
-
-</details>
+2. Copy the entire contents of [`export.js`](export.js)
+3. Paste into the console input at the bottom and press **Enter**
+4. A JSON file will be downloaded automatically
 
 ### Import (on new machine)
 
 1. Open the **Browser Console**: `Cmd+Shift+J` (macOS) / `Ctrl+Shift+J` (Windows/Linux)
-2. Paste the following one-liner and press **Enter**:
-
-```js
-fetch("https://raw.githubusercontent.com/tazawa-masayoshi/zen-tab-porter/main/import.js").then(r=>r.text()).then(eval)
-```
-
-3. Select the exported JSON file in the file picker dialog
-4. Wait for the import to complete (progress is logged to the console)
-
-<details>
-<summary>Alternative: manual copy-paste</summary>
-
-Copy the entire contents of [`import.js`](import.js), paste into the console, and press Enter.
-
-</details>
+2. Copy the entire contents of [`import.js`](import.js)
+3. Paste into the console input at the bottom and press **Enter**
+4. Select the exported JSON file in the file picker dialog
+5. Wait for the import to complete (progress is logged to the console)
 
 > **Note**: If the console shows a "Scam Warning!" when you paste, type `allow pasting` and press Enter first.
 
